@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "com.tencent.puerts.core": "file:../../../unity/upms/core",
+    "com.tencent.puerts.commonjs": "file:../../../unity/upms/commonjs",
+    "com.tencent.puerts.v8": "file:../../../unity/upms/v8",
+    "com.tencent.puerts.quickjs": "file:../../../unity/upms/quickjs",
+    "com.tencent.puerts.nodejs": "file:../../../unity/upms/nodejs",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  }
+}

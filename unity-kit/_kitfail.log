@@ -1,0 +1,14 @@
+[run] compiling TypeScript...
+[run] compiled modules: main.mjs
+[run] launching Unity (backend=v8, entry=main.mjs)...
+
+----- run.log (filtered) -----
+[unity-kit] backend=V8
+[unity-kit] running main.mjs
+[main.ts] hello from TypeScript running in Unity via puerts
+[unity-kit] KIT_FAIL System.InvalidOperationException: D:/w/git/unity-org/puerts/unity-kit/project/Assets/StreamingAssets/main.mjs:18: Error: assertion failed: math works
+  at Puerts.ExpressionsWrap+Helpper.CheckException (System.IntPtr apis, System.IntPtr scope) [0x0001c] in D:\w\git\unity-org\puerts\unity\upms\core\Runtime\Src\PInvoke\Wrapper\ExpressionsWrap.cs:135 
+[unity-kit] KIT_FAIL exit=1
+------------------------------
+
+[run] Unity exited with code 1 -> FAIL

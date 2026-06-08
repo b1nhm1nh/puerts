@@ -1,0 +1,14 @@
+[run] compiling TypeScript...
+[run] compiled modules: main.mjs
+[run] launching Unity (backend=qjs, entry=main.mjs)...
+
+----- run.log (filtered) -----
+[unity-kit] backend=QuickJS
+[unity-kit] running main.mjs
+[main.ts] hello from TypeScript running in Unity via puerts
+[main.ts] UnityEngine.Vector3.one = (1, 1, 1)
+[main.ts] setTimeout fired — async loop is alive
+[unity-kit] KIT_PASS exit=0
+------------------------------
+
+[run] Unity exited with code 0 -> PASS

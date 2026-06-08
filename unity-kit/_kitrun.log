@@ -1,0 +1,11 @@
+[run] compiling TypeScript...
+[run] compiled modules: main.mjs
+[run] launching Unity (backend=v8, entry=main.mjs)...
+
+----- run.log (filtered) -----
+[unity-kit] backend=V8
+[unity-kit] KIT_FAIL System.ArgumentNullException: String reference not set to an instance of a String.
+[unity-kit] KIT_FAIL exit=1
+------------------------------
+
+[run] Unity exited with code 1 -> FAIL

@@ -46,7 +46,8 @@ function selectVisualStudioGenerator() {
       const versionMap = {
          15: 'Visual Studio 15 2017',
          16: 'Visual Studio 16 2019',
-         17: 'Visual Studio 17 2022'
+         17: 'Visual Studio 17 2022',
+         18: 'Visual Studio 18 2026'
       };
       
       const bestVersion = sortedVS[0].majorVersion;

@@ -1,3 +1,18 @@
 .DS_Store
 .vscode
 unity/native/papi-python/build_linux_x64_papi-python_debug
+
+# unity-kit
+unity-kit/node_modules
+unity-kit/run.log
+unity-kit/project/Library
+unity-kit/project/Temp
+unity-kit/project/Obj
+unity-kit/project/obj
+unity-kit/project/Logs
+unity-kit/project/UserSettings
+unity-kit/project/Packages/packages-lock.json
+unity-kit/project/Assets/StreamingAssets/*.mjs
+unity-kit/project/Assets/StreamingAssets/*.mjs.meta
+unity-kit/project/Assets/StreamingAssets/*.js
+unity-kit/project/Assets/StreamingAssets/*.js.map

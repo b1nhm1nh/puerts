@@ -30,6 +30,19 @@ namespace NUnit {
             }
         }
 
+        // Lifecycle attribute stubs so this shim is self-sufficient without nunit.framework.
+        // The puerts reflection runner (Tester.cs) never invokes these; they exist only so
+        // code using [OneTimeSetUp]/[OneTimeTearDown] (e.g. the PUERTS_GENERAL blocks) compiles.
+        [System.AttributeUsage(System.AttributeTargets.Method, Inherited = false, AllowMultiple = false)]
+        public sealed class OneTimeSetUpAttribute : UnityEngine.Scripting.PreserveAttribute
+        {
+        }
+
+        [System.AttributeUsage(System.AttributeTargets.Method, Inherited = false, AllowMultiple = false)]
+        public sealed class OneTimeTearDownAttribute : UnityEngine.Scripting.PreserveAttribute
+        {
+        }
+
         public class StringAssert
         {
             public static void Contains(string a, string b)
